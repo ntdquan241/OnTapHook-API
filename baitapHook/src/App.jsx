@@ -20,6 +20,11 @@ function App() {
 
     {/* <BookList></BookList> */}
     <AxiosBookList></AxiosBookList>
+    <SimpleEffect></SimpleEffect>
+    <SimpleCallback></SimpleCallback>
+    <SimpleReducer></SimpleReducer>
+    <SimpleRef></SimpleRef>
+    <SimpleMemo></SimpleMemo>
       </>
   )
 }
